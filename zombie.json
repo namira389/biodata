@@ -1,0 +1,34 @@
+[
+    {
+        "nama" : "peashooter",
+        "almanac statistic" : {
+            "sun cost" : "100",
+            "recharge" : "7,5 sec",
+            "damage" : "20",
+            "toughness" : "300",
+            "range" : "straight"
+        }
+        
+    },
+
+    {
+       "nama" : "ice-shroom",
+        "almanac statistic" : {
+            "sun cost" : "75",
+            "recharge" : "very slow",
+            "damage" : "Normal,immobilizes,zombies",
+            "area" : "full board",
+            "usage" : "single use,instant"
+        } 
+    },
+
+    {
+        "nama" : "tall-nut",
+        "almanac statistic" : {
+            "sun cost" : "125",
+            "recharge" : "slow",
+            "toughness" : "very high",
+            "special" : "cannot be vaulted or jumped over"
+        } 
+    }
+]
