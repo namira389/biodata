@@ -1,0 +1,23 @@
+{
+    "nama" :"Namira bilqish waqiah",
+    "tempat_lahir" :"Bandung",
+    "tanggal_lahir" :"2009-25-09",
+    "uang" :"true",
+    "alamat" : {
+        "jalan" : "Namira endah 2 RT 02 RW 16",
+        "desa" :"Sadang",
+        "kecamatan" :"Margahayu tengah"
+    },
+    "hobi" : [
+        "Badminton",
+        "Tidur",
+        "Main"
+
+    ],
+    "kontak" : {
+        "email" : "namirabilqis62@gmail.com",
+        "whatsapp" : "083817458231",
+        "github" : "namirabilqis62",
+        "instagram" : "bilqis_30"
+    }
+}
